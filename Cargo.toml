@@ -25,7 +25,7 @@ tempfile = "3.27"
 shellexpand = "3.1"
 # Use system libgit2/OpenSSL by default so Linux `cargo install` does not
 # depend on vendored OpenSSL source builds and local Perl module availability.
-git2 = { version = "0.21.0", features = ["https", "ssh"] }
+git2 = { version = "0.22.0", features = ["https", "ssh"] }
 
 [target.'cfg(target_os = "macos")'.dependencies]
 # Keep vendored libgit2/OpenSSL on macOS to preserve the Darwin build stability
